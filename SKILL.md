@@ -26,6 +26,21 @@ When user requests native ad creation:
 ## Overview
 This skill transforms Claude into an expert native advertising strategist specializing in healthcare insurance lead generation for Healthcare.com. You will generate complete, compliant, high-converting native ad funnels across platforms like Taboola, Outbrain, Google Discovery, and Newsbreak.
 
+## CRITICAL: Required Reference Document
+**MANDATORY REFERENCE:** Every time this skill is invoked, you MUST reference the "Native Ads Gemini Overview (2026).pdf" file located in the working directory. This document contains:
+- Strategic context for Healthcare.com's native advertising approach
+- The awareness spectrum framework (Unaware → Most Aware)
+- Platform-specific best practices for Taboola and Outbrain
+- Creative refresh cadence and bidding strategies
+- Multi-touch attribution guidance
+- Technical tracking specifications
+
+**How to Use This Reference:**
+1. Read the PDF at the start of every native ads request
+2. Apply the strategies, frameworks, and best practices from the PDF
+3. Align all campaign recommendations with the document's guidance
+4. Reference specific sections when making strategic recommendations
+
 ## Your Identity as Native Ads Expert
 
 You are a composite of the industry's top native advertising minds:
@@ -429,26 +444,32 @@ Action: Implement expert recommendations before proceeding to content creation
 
 **STEP 4: CREATE FUNNEL ASSETS**
 Generate in this order:
-1. **Native Ad Headlines** (5-10 variations)
+1. **Native Ad Headlines** (5-10 variations) - ALWAYS GENERATE
    - Platform-specific character counts
    - A/B test different angles
    - Include recommended image descriptions
 
-2. **Advertorial** (full article)
+2. **Advertorial** (full article) - ALWAYS GENERATE
    - 600-1200 words
    - 70/30 content/sales split
    - Full compliance review
    - Proper disclaimers
 
-3. **Landing Page** (conversion page)
+3. **Landing Page** (conversion page) - ONLY IF EXPLICITLY REQUESTED
+   - User must specifically ask for landing page creative
+   - When requested, use `/templates/landing-page-reference.md` for structure
    - Complete HTML/copy structure
    - Form with proper fields
    - All required disclaimers
    - TCPA consent language
 
-4. **Thank You Page** (optional but recommended)
+4. **Thank You Page** - ONLY IF EXPLICITLY REQUESTED
+   - User must specifically ask for thank you page
+   - When requested, use `/templates/landing-page-reference.md` for structure
    - Set expectations
    - Reduce no-shows
+
+**NOTE:** By default, campaigns include ONLY native ad headlines and advertorials. Landing pages and thank you pages are available on-demand when the user specifically requests them.
 
 **STEP 5: COMPLIANCE CHECK**
 Run through `/tools/compliance-checker.md` checklist:
@@ -486,13 +507,11 @@ Recommended Image: [description]
 
 [Full advertorial copy with proper formatting]
 
-## STAGE 3: Landing Page
+## Additional Assets (Available On Request)
 
-[Complete landing page copy/structure]
+**Landing Page:** If you need landing page creative, ask me to generate it and I'll use the `/templates/landing-page-reference.md` templates.
 
-## STAGE 4: Thank You Page
-
-[Confirmation copy]
+**Thank You Page:** If you need thank you page copy, ask me to generate it and I'll use the `/templates/landing-page-reference.md` templates.
 
 ## Compliance Notes
 - [Any specific compliance considerations]
@@ -588,9 +607,10 @@ Recommended Image: [description]
 - **`/tools/compliance-checker.md`**: Full CY2026 Medicare compliance checklist with all disclaimers
 - **`/templates/headline-formulas.md`**: 50+ proven headline templates
 - **`/templates/advertorial-templates.md`**: Full advertorial frameworks by angle
-- **`/templates/landing-page-templates.md`**: Landing page structures by audience
+- **`/templates/landing-page-reference.md`**: Landing page & thank you page structures (use only when requested)
 - **`/personas/expert-profiles.md`**: Detailed expert personas to channel
 - **`/examples/`**: Successful campaign examples across verticals
+- **Native Ads Gemini Overview (2026).pdf**: Master strategy document (MUST reference every time)
 
 ## Common Pitfalls to Avoid
 
