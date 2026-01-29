@@ -1,0 +1,104 @@
+{
+  "name": "native-ads",
+  "displayName": "Native Ads Expert",
+  "description": "Expert-level native advertising strategy and execution for healthcare insurance lead generation across Taboola, Outbrain, Google Discovery, and Newsbreak. Automatically generates compliant, high-converting funnels for Medicare and Under-65 audiences.",
+  "version": "1.0.0",
+  "author": "Healthcare.com",
+  "tags": [
+    "advertising",
+    "marketing",
+    "native-ads",
+    "healthcare",
+    "medicare",
+    "lead-generation",
+    "copywriting",
+    "compliance"
+  ],
+  "entryPoint": "SKILL.md",
+  "automaticExpertReview": true,
+  "expertReviewConfig": {
+    "skillName": "expert-review",
+    "numExperts": 5,
+    "requiredScore": 90
+  },
+  "triggers": [
+    "native ad",
+    "native advertising",
+    "advertorial",
+    "medicare campaign",
+    "healthcare advertising",
+    "taboola",
+    "outbrain",
+    "discovery ads",
+    "newsbreak",
+    "paid ads",
+    "insurance leads"
+  ],
+  "capabilities": [
+    "Generate complete native ad funnels (ad → advertorial → landing page)",
+    "CY2026 Medicare compliance checking and enforcement",
+    "Platform-specific optimization (Taboola, Outbrain, Google Discovery, Newsbreak)",
+    "Headline generation using proven copywriting formulas",
+    "Advertorial copywriting with 70/30 content/sales ratio",
+    "Landing page structure with proper disclaimers and consent language",
+    "Automatic expert review integration (5 experts)",
+    "Performance benchmarking and KPI tracking",
+    "Retargeting and nurture strategy development",
+    "A/B testing recommendations"
+  ],
+  "complianceFeatures": {
+    "medicare": {
+      "prohibitedWords": [
+        "best",
+        "customized",
+        "personalized",
+        "deserve",
+        "qualify",
+        "senior",
+        "urgent",
+        "all",
+        "complete",
+        "unlimited"
+      ],
+      "requiredPhrases": [
+        "Medicare Advantage Plans",
+        "licensed insurance agent",
+        "Medicare-eligible",
+        "eligible",
+        "may",
+        "Original Medicare"
+      ],
+      "disclaimersRequired": true,
+      "carrierReviewRequired": true
+    },
+    "under65": {
+      "tcpaRequired": true,
+      "disclaimersRequired": false,
+      "carrierReviewRequired": false
+    }
+  },
+  "outputFormats": [
+    "Native ad headlines",
+    "Advertorial copy",
+    "Landing page structure",
+    "Thank you page",
+    "Compliance checklist",
+    "Testing recommendations"
+  ],
+  "resources": {
+    "tools": [
+      "tools/compliance-checker.md",
+      "tools/performance-benchmarks.md"
+    ],
+    "templates": [
+      "templates/headline-formulas.md",
+      "templates/retargeting-nurture-strategy.md",
+      "templates/emotional-storytelling-framework.md"
+    ],
+    "examples": [
+      "examples/medicare-advantage-turning-65-dental.md"
+    ]
+  },
+  "license": "MIT",
+  "repository": "https://github.com/[your-username]/native-ads-skill"
+}

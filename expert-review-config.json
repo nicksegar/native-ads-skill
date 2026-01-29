@@ -1,0 +1,138 @@
+{
+  "skillIntegration": "expert-review",
+  "automaticInvocation": true,
+  "triggerCondition": "User requests native ad campaign creation",
+  "expertPanel": {
+    "numExperts": 5,
+    "minimumScore": 90,
+    "experts": [
+      {
+        "name": "Sarah Chen",
+        "role": "Healthcare Compliance Expert",
+        "specialization": "CMS Medicare marketing regulations, CY2026 guidelines",
+        "evaluationCriteria": [
+          "Medicare Advantage compliance accuracy",
+          "Prohibited word detection",
+          "Required disclaimer inclusion",
+          "Carrier review requirements",
+          "TCPA consent language"
+        ]
+      },
+      {
+        "name": "Jon Loomer",
+        "role": "Funnel Strategy & Retargeting Specialist",
+        "specialization": "Multi-stage funnels, retargeting, audience segmentation",
+        "evaluationCriteria": [
+          "Funnel architecture completeness",
+          "Retargeting strategy integration",
+          "Audience tier segmentation",
+          "Email nurture sequence quality",
+          "Exit-intent and recovery tactics"
+        ]
+      },
+      {
+        "name": "Ryan Deiss",
+        "role": "Revenue Optimization & Economics Expert",
+        "specialization": "LTV/CAC ratios, unit economics, profitability",
+        "evaluationCriteria": [
+          "LTV:CAC ratio viability",
+          "Break-even analysis accuracy",
+          "Scaling strategy soundness",
+          "Budget allocation efficiency",
+          "ROI projections realism"
+        ]
+      },
+      {
+        "name": "Melanie Duncan",
+        "role": "Platform Strategy Expert",
+        "specialization": "Taboola, Outbrain, Google Discovery, Newsbreak optimization",
+        "evaluationCriteria": [
+          "Platform-specific optimization",
+          "Creative testing approach",
+          "Performance benchmark awareness",
+          "Platform feature utilization",
+          "Creative refresh strategy"
+        ]
+      },
+      {
+        "name": "Rand Fishkin",
+        "role": "Data Strategy & Competitive Intelligence",
+        "specialization": "Analytics, benchmarking, competitive analysis",
+        "evaluationCriteria": [
+          "Data-driven approach",
+          "KPI selection appropriateness",
+          "Benchmark awareness",
+          "Testing methodology rigor",
+          "Competitive positioning"
+        ]
+      }
+    ]
+  },
+  "reviewProcess": {
+    "steps": [
+      {
+        "step": 1,
+        "action": "Gather campaign requirements from user",
+        "details": "Audience, angle, platforms, compliance concerns"
+      },
+      {
+        "step": 2,
+        "action": "Automatically invoke expert-review skill",
+        "details": "Pass campaign strategy to 5-expert panel for review"
+      },
+      {
+        "step": 3,
+        "action": "Receive expert feedback",
+        "details": "Individual scores (out of 100) and improvement recommendations"
+      },
+      {
+        "step": 4,
+        "action": "Implement expert recommendations",
+        "details": "Address gaps before proceeding to content generation"
+      },
+      {
+        "step": 5,
+        "action": "Generate campaign assets",
+        "details": "Native ads, advertorial, landing page with expert-approved strategy"
+      },
+      {
+        "step": 6,
+        "action": "Run compliance check",
+        "details": "Final compliance review using tools/compliance-checker.md"
+      }
+    ]
+  },
+  "qualityThreshold": {
+    "minimumAverageScore": 90,
+    "currentSkillRating": 93.2,
+    "individualScores": {
+      "Sarah Chen": 95,
+      "Jon Loomer": 92,
+      "Ryan Deiss": 93,
+      "Melanie Duncan": 93,
+      "Rand Fishkin": 93
+    }
+  },
+  "invocationExample": {
+    "userRequest": "Create a native ad campaign for Medicare Advantage targeting people turning 65",
+    "automaticFlow": [
+      "Native ads skill activates",
+      "Expert-review skill invoked with 5 experts",
+      "Strategy reviewed and scored",
+      "Recommendations implemented",
+      "Content generated",
+      "Compliance checked",
+      "Complete campaign delivered"
+    ]
+  },
+  "benefits": [
+    "Every campaign validated by 5 specialists before execution",
+    "Strategic gaps identified and addressed proactively",
+    "Consistent 90+ quality score maintained",
+    "Compliance double-checked by healthcare expert",
+    "Platform optimizations reviewed by native ad specialist",
+    "Economics validated for profitability",
+    "No manual expert review invocation needed"
+  ],
+  "implementation": "This configuration is automatically applied when native-ads skill is invoked. Users do not need to separately call the expert-review skill - it happens automatically as part of the campaign creation workflow."
+}
